@@ -1,4 +1,3 @@
-%%writefile app.py
 # Importing the necessary libraries for UI, PDF processing, NLP, and Data Handling
 import streamlit as st
 import PyPDF2
